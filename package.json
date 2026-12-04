@@ -1,6 +1,6 @@
 {
   "name": "octo-battle",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "description": "A battle game with octocats.",
   "main": "lib/index.js",
   "scripts": {
